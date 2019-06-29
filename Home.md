@@ -1,5 +1,4 @@
 Welcome to the notes wiki!
 `目录`
 ***
-### 1. 
-<a href='/notes/wiki/_new'>2333</a>
+### 1. [创建一个简单的vue项目](../创建vue项目)
