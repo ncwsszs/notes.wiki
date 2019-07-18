@@ -33,3 +33,24 @@ js方法
     }
 ```
 ps:_注意row-click后跟的方法不要加括号_
+
+* ### element-ui多选框reserve-selection指定row-key保留数据更新之前的数据
+html:
+```jsx
+        <el-table
+          :data="memberdata"
+          style="width: 100%"
+          height="95%"
+          v-loading="loading"
+          @row-click="clickRow"
+          ref="membertable"
+          :row-style="{cursor:'pointer'}"
+          row-key="userId"
+        >
+          <el-table-column :reserve-selection="true" type="selection" width="55"></el-table-column>
+          <el-table-column prop="userName" :label="rolename" width="180"></el-table-column>
+        </el-table>
+```
+注意：**reserve-selection**属性需要放在列上
+
+参考自：_https://www.cnblogs.com/steamed-twisted-roll/p/9629681.html_
