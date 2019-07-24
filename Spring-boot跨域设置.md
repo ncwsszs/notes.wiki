@@ -1,5 +1,10 @@
 ## Spring boot跨域设置
 ***
+最新：亲测有效，
+https://docs.spring.io/spring/docs/5.1.8.RELEASE/spring-framework-reference/web.html#mvc-cors-filter
+https://blog.csdn.net/superpeepi_csdn/article/details/72625521
+***
+
 从request 中的header中获取Origin，来做配置，最终成功并满足需求。
 
 ```jsx
