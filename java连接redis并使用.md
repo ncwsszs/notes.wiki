@@ -1,0 +1,9 @@
+_https://www.jianshu.com/p/fd65156ff630_
+补充：
+需要添加依赖
+<dependency>
+    <groupId>redis.clients</groupId>
+    <artifactId>jedis</artifactId>
+    <version>3.0.1</version>
+</dependency>
+_https://www.jianshu.com/p/a1eb6f49f7b9_
