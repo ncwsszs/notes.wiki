@@ -4,6 +4,8 @@ v-on:contextmenu.prevent = "事件名称"
 
 _https://www.cnblogs.com/sxz2008/p/7058778.html_
 
+下面是普通方法：
+
 ```jsx
   mounted() {
     this.$nextTick(() => {
