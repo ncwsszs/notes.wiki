@@ -1,4 +1,9 @@
 以elementui的颜色选择器为例子
+参考：_https://www.cnblogs.com/7qin/p/9607272.html_
+
+_https://blog.csdn.net/will5451/article/details/80651741_
+
+_https://github.com/ElemeFE/element/blob/dev/packages/color-picker/src/main.vue_
 
 el-color-picker动态改变组件中标签属性并向组件添加标签
 
