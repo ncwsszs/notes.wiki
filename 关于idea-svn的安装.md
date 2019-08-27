@@ -1,0 +1,1 @@
+需要重新安装，将安装过程中的 command line client tools 选项选中
