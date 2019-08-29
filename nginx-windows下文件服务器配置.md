@@ -17,7 +17,7 @@ _https://www.runoob.com/w3cnote/nginx-install-and-config.html_
 	}
 ```
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 记录：
 
 关于在url前面增加前缀的方法（坑）
