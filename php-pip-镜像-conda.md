@@ -1,4 +1,5 @@
 https://mirrors.tuna.tsinghua.edu.cn/help/pypi/
+https://mirror.tuna.tsinghua.edu.cn/help/anaconda/
 
 临时使用
 pip install -i https://pypi.tuna.tsinghua.edu.cn/simple some-package
